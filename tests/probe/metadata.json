@@ -1,0 +1,8 @@
+{
+  "name": "Isolated OSK tests",
+  "uuid": "check-osk@local.test",
+  "shell-version": [
+    "51"
+  ],
+  "description": "Only inside the test sandbox"
+}

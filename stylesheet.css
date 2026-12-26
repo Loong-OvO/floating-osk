@@ -1,0 +1,17 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+#keyboard.fosk-floating {
+  border-radius: 20px;
+  padding-bottom: 8px;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.27);
+}
+.fosk-bar { spacing: 6px; padding: 0 4px; }
+.fosk-control { min-width: 64px; height: 44px; border-radius: 12px; }
+.fosk-control:hover, .fosk-move:hover { background-color: rgba(128,128,128,0.15); }
+.fosk-control:active, .fosk-control.dragging, .fosk-move.dragging {
+  background-color: rgba(128,128,128,0.28);
+}
+.fosk-move { height: 44px; border-radius: 12px; }
+.fosk-grip { width: 72px; height: 5px; border-radius: 3px; background-color: rgba(150,150,150,0.95); }
+.fosk-label { font-size: 0.95em; font-weight: 600; }
+.fosk-glyph { icon-size: 20px; }
+.fosk-docked { margin: 0 4px; padding: 0 12px; background-color: rgba(128,128,128,0.15); }

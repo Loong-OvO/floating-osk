@@ -1,0 +1,10 @@
+{
+  "uuid": "floating-osk@loong.local",
+  "name": "悬浮键盘 · Floating OSK",
+  "description": "移动和缩放 GNOME 原生屏幕键盘。拖动横条换位置，拖动右侧手柄调大小，点击按钮切换停靠。",
+  "shell-version": [
+    "51"
+  ],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.loong-floating-osk"
+}
